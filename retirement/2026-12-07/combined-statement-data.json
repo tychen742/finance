@@ -1,0 +1,51 @@
+{
+  "statement_period": [
+    "2016-12-07",
+    "2026-12-04"
+  ],
+  "source": "Fidelity generated combined online statement",
+  "captured_on": "2026-12-07",
+  "accounts": [
+    {
+      "plan": "50405",
+      "name": "UM 403(b)",
+      "employee_contributions": 12505.65,
+      "employer_contributions": 0,
+      "fees_net": 0.58,
+      "change_in_value": 1030.57,
+      "ending_balance": 13536.8,
+      "vested_balance": null,
+      "vesting_display": "N/A",
+      "dividends_interest": 426.05
+    },
+    {
+      "plan": "72954",
+      "name": "UM 457(b)",
+      "employee_contributions": 20414.13,
+      "employer_contributions": 0,
+      "fees_net": 1.92,
+      "change_in_value": 2491.38,
+      "ending_balance": 22907.43,
+      "vested_percent": 100,
+      "vested_balance": 22907.43,
+      "dividends_interest": 874
+    },
+    {
+      "plan": "95899",
+      "name": "UM 401(a) ERIP",
+      "employee_contributions": 0,
+      "employer_contributions": 20414.13,
+      "fees_net": -106.66,
+      "change_in_value": 2469.38,
+      "ending_balance": 22776.85,
+      "vested_percent": 0,
+      "vested_balance": 0,
+      "dividends_interest": 861.68
+    }
+  ],
+  "total_balance": 59221.08,
+  "investment_elections_as_of": "2026-12-07",
+  "all_plans_future_contributions": "100% Fidelity 500 Index",
+  "combined_period_time_weighted_return_percent": 33.3,
+  "pdf_status": "Not yet saved; site uses browser print dialog."
+}

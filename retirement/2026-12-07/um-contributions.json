@@ -1,0 +1,27 @@
+{
+  "source": "UM System MyHR Total Rewards",
+  "period_start": "2025-09-01",
+  "period_end": "2026-08-31",
+  "currency": "USD",
+  "rows": [
+    {
+      "plan": "401(a)",
+      "university_paid": 7057.32,
+      "employee_paid": 0
+    },
+    {
+      "plan": "403(b)",
+      "university_paid": 0,
+      "employee_paid": 5293.05
+    },
+    {
+      "plan": "457(b)",
+      "university_paid": 0,
+      "employee_paid": 7057.32
+    }
+  ],
+  "notes": [
+    "Transcribed from page reviewed earlier in this chat. Contributions, not balances.",
+    "Applicable DB or Hybrid pension benefit is excluded."
+  ]
+}

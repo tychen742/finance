@@ -1,0 +1,33 @@
+{
+  "captured_on": "2026-12-07",
+  "retention": "No automatic deletion configured; retained in finance workspace until removed.",
+  "source_documents": [
+    {
+      "file": "sources/FXAIX-quarterly-review.pdf",
+      "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/SHDOCS/FXAIX/hosts/sh_comm_qfr.000650.RETAIL_pdf.pdf",
+      "note": "Official fund review; reporting date is printed inside PDF and may differ from account snapshot."
+    }
+  ],
+  "files": [
+    {
+      "file": "fidelity-holdings.json",
+      "bytes": 2326,
+      "sha256": "d0778b59dc48096133489e7ec2548075aacc18bfb3b50834d7a99489f06f915d"
+    },
+    {
+      "file": "holdings-table.html",
+      "bytes": 1418,
+      "sha256": "f1626f50531555ca5d738d8d1dcba7d60aa4c22fc5e67f0287bd3a068507f67c"
+    },
+    {
+      "file": "um-contributions.json",
+      "bytes": 600,
+      "sha256": "b1d290cdb41c616eaf6574c2d14b2677fd16cd517584bfc713d0d967bc8c29be"
+    },
+    {
+      "file": "sources/FXAIX-quarterly-review.pdf",
+      "bytes": 273323,
+      "sha256": "58eb8a55f5d211b9f9456b8efe76756fffdfe67b32e6e001aa8ee36bf4aeb9f2"
+    }
+  ]
+}

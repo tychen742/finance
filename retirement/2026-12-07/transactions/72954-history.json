@@ -1,0 +1,276 @@
+{
+  "plan": "72954",
+  "captured_on": "2026-12-07",
+  "requested_period": [
+    "2016-12-07",
+    "2026-12-04"
+  ],
+  "source": "https://workplaceservices.fidelity.com/mybenefits/savings2/navigation/dc/History?view=sod_detail&dateRange=12/07/2016-12/04/2026&planNum=72954",
+  "capture_method": "Transcribed from all visible transaction summary entries; individual expanded trade details not yet captured.",
+  "records": [
+    {
+      "date": "2026-11-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 599.87
+    },
+    {
+      "date": "2026-11-09",
+      "type": "Exchange In",
+      "description": "Exchanges",
+      "amount_usd": 20094.81
+    },
+    {
+      "date": "2026-11-09",
+      "type": "Exchange Out",
+      "description": "Exchanges",
+      "amount_usd": -20094.81
+    },
+    {
+      "date": "2026-11-09",
+      "type": "Realized Gain/Loss",
+      "description": "",
+      "amount_usd": 2376.65
+    },
+    {
+      "date": "2026-10-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 599.87
+    },
+    {
+      "date": "2026-10-02",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 6.39
+    },
+    {
+      "date": "2026-09-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 599.87
+    },
+    {
+      "date": "2026-08-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-07-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-07-10",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 1.56
+    },
+    {
+      "date": "2026-06-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-05-29",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-05-15",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 262.19
+    },
+    {
+      "date": "2026-04-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-03-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-02-27",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2026-01-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2025-12-30",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 395.13
+    },
+    {
+      "date": "2025-12-24",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2025-11-26",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2025-10-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2025-09-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 588.11
+    },
+    {
+      "date": "2025-08-29",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 618.0
+    },
+    {
+      "date": "2025-07-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 622.4
+    },
+    {
+      "date": "2025-06-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 730.4
+    },
+    {
+      "date": "2025-05-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2025-05-09",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 56.9
+    },
+    {
+      "date": "2025-04-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2025-03-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2025-03-10",
+      "type": "Fees",
+      "description": "REVENUE CREDIT",
+      "amount_usd": 1.92
+    },
+    {
+      "date": "2025-02-28",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2025-01-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2024-12-30",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 146.16
+    },
+    {
+      "date": "2024-12-24",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2024-11-27",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2024-10-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2024-09-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 578.0
+    },
+    {
+      "date": "2024-07-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 644.4
+    },
+    {
+      "date": "2024-05-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 680.0
+    },
+    {
+      "date": "2024-05-10",
+      "type": "Dividend",
+      "description": "",
+      "amount_usd": 5.67
+    },
+    {
+      "date": "2024-04-30",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 680.0
+    },
+    {
+      "date": "2024-04-01",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 1020.0
+    },
+    {
+      "date": "2024-02-29",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 680.0
+    },
+    {
+      "date": "2024-01-31",
+      "type": "Contribution",
+      "description": "Contributions: Employee",
+      "amount_usd": 680.0
+    }
+  ]
+}

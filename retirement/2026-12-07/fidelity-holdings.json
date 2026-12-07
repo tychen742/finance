@@ -1,0 +1,68 @@
+{
+  "captured_on": "2026-12-07",
+  "source": "https://workplaceservices.fidelity.com/mybenefits/navstation/app/portfolioInvestments",
+  "homepage_as_of": "2026-12-04",
+  "holdings_as_of": "2026-12-03",
+  "currency": "USD",
+  "total_value": 59221.08,
+  "vesting": "Unverified",
+  "notes": [
+    "Manually captured from signed-in Fidelity page; not an official statement export.",
+    "Cost basis is Fidelity investment-level bookkeeping and is not a lifetime performance calculation.",
+    "Displayed share quantities are rounded; preserve reported values rather than recalculating them.",
+    "No automatic deletion; local files persist until removed."
+  ],
+  "holdings": [
+    {
+      "account": "UM 403(B)",
+      "plan_number": "50405",
+      "ticker": "FXAIX",
+      "investment": "Fidelity 500 Index",
+      "quantity": 53.284,
+      "last_price_usd": 254.05,
+      "last_price_change_usd": -3.75,
+      "current_value_usd": 13536.8,
+      "daily_gain_loss_usd": -199.82,
+      "daily_gain_loss_percent": -1.45,
+      "total_gain_loss_usd": -437.68,
+      "total_gain_loss_percent": -3.13,
+      "cost_basis_per_share_usd": 262.26,
+      "cost_basis_total_usd": 13974.48,
+      "holdings_as_of": "2026-12-03"
+    },
+    {
+      "account": "UM 457(B)",
+      "plan_number": "72954",
+      "ticker": "FXAIX",
+      "investment": "Fidelity 500 Index",
+      "quantity": 90.169,
+      "last_price_usd": 254.05,
+      "last_price_change_usd": -3.75,
+      "current_value_usd": 22907.43,
+      "daily_gain_loss_usd": -338.13,
+      "daily_gain_loss_percent": -1.45,
+      "total_gain_loss_usd": -759.27,
+      "total_gain_loss_percent": -3.21,
+      "cost_basis_per_share_usd": 262.47,
+      "cost_basis_total_usd": 23666.7,
+      "holdings_as_of": "2026-12-03"
+    },
+    {
+      "account": "UM 401(A) ERIP",
+      "plan_number": "95899",
+      "ticker": "FXAIX",
+      "investment": "Fidelity 500 Index",
+      "quantity": 89.655,
+      "last_price_usd": 254.05,
+      "last_price_change_usd": -3.75,
+      "current_value_usd": 22776.85,
+      "daily_gain_loss_usd": -336.21,
+      "daily_gain_loss_percent": -1.45,
+      "total_gain_loss_usd": -740.56,
+      "total_gain_loss_percent": -3.15,
+      "cost_basis_per_share_usd": 262.31,
+      "cost_basis_total_usd": 23517.41,
+      "holdings_as_of": "2026-12-03"
+    }
+  ]
+}
