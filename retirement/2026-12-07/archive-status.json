@@ -1,0 +1,32 @@
+{
+  "status": "incomplete; Fidelity session expired December 8, 2026",
+  "retention": "Local workspace files, no automatic deletion. No backup configured by this task.",
+  "saved": [
+    "Three plan highlights PDFs and searchable text",
+    "Shared September 2026 fund-change notice",
+    "Four UM 2026 retirement SPDs (DC, Hybrid, DB, voluntary); core-plan applicability not established",
+    "155 transaction summary entries: 36 for 403(b), 44 for 457(b), 75 for 401(a); contribution totals reconciled to combined statement",
+    "Combined statement numeric data and vesting snapshot"
+  ],
+  "outstanding": [
+    "Official combined statement PDF; print dialog could not be operated through available browser controls",
+    "Monthly/quarterly statement PDFs have not been archived",
+    "Individual expanded transaction details and trade confirmations have not been captured",
+    "Complete plan-literature inventory for 401(a) and 457(b) remains to be reviewed",
+    "403(b) literature lists many forms/notices as N/A online, postal ordering only; no postal orders submitted",
+    "Fund prospectuses and remaining online notices not exhaustively downloaded"
+  ],
+  "statement_range_requested": [
+    "2016-12-07",
+    "2026-12-04"
+  ],
+  "transaction_earliest_visible": {
+    "50405": "2024-07-31",
+    "72954": "2024-01-31",
+    "95899": "2024-01-31"
+  },
+  "sources": {
+    "spd_index": "https://www.umsystem.edu/departments-staff/human-resources/benefits-retirement/plan-documents-required-notices/summary-plan-description-spd",
+    "plan_highlights": "Downloaded via Fidelity Plan Information and Documents to Broadridge PDF Download"
+  }
+}

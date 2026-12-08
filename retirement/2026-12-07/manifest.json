@@ -1,14 +1,17 @@
 {
-  "captured_on": "2026-12-07",
-  "retention": "No automatic deletion configured; retained in finance workspace until removed.",
-  "source_documents": [
-    {
-      "file": "sources/FXAIX-quarterly-review.pdf",
-      "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/SHDOCS/FXAIX/hosts/sh_comm_qfr.000650.RETAIL_pdf.pdf",
-      "note": "Official fund review; reporting date is printed inside PDF and may differ from account snapshot."
-    }
-  ],
+  "updated_on": "2026-12-08",
+  "status_file": "archive-status.json",
   "files": [
+    {
+      "file": "archive-status.json",
+      "bytes": 1647,
+      "sha256": "d81d68a6b8868432524f56040a1e1d6afdf6899f461b22905a974e9a157494dc"
+    },
+    {
+      "file": "combined-statement-data.json",
+      "bytes": 1422,
+      "sha256": "dce57477d04699af0fa0819e7230b74d8095aab55725116177e8ec6e2ef7d580"
+    },
     {
       "file": "fidelity-holdings.json",
       "bytes": 2326,
@@ -20,14 +23,119 @@
       "sha256": "f1626f50531555ca5d738d8d1dcba7d60aa4c22fc5e67f0287bd3a068507f67c"
     },
     {
-      "file": "um-contributions.json",
-      "bytes": 600,
-      "sha256": "b1d290cdb41c616eaf6574c2d14b2677fd16cd517584bfc713d0d967bc8c29be"
+      "file": "index.html",
+      "bytes": 3456,
+      "sha256": "5d1a5279981136f23bd8603b60e4faffba15c57dcfb2b305d2c915ec8397ec64"
+    },
+    {
+      "file": "plan-documents/401a-plan-highlights.pdf",
+      "bytes": 9222,
+      "sha256": "a03e0403625356d7e3a06914d1d56dd2442caccc9f807227d4567737095f8227"
+    },
+    {
+      "file": "plan-documents/401a-plan-highlights.txt",
+      "bytes": 3426,
+      "sha256": "f1aa587a904c07b2506c3bac9a877dd7840d7f25ccfb57ae3cac884663e9c446"
+    },
+    {
+      "file": "plan-documents/403b-plan-highlights.pdf",
+      "bytes": 13570,
+      "sha256": "91cf2a3b6cf1070f91766b6dbb8bf8f3427cacd401068561d3b54e33fa60a7f5"
+    },
+    {
+      "file": "plan-documents/403b-plan-highlights.txt",
+      "bytes": 6383,
+      "sha256": "c45c0aae058045e7d76c90828a4f72c7450e90d567ea9110b5284f423f17aaec"
+    },
+    {
+      "file": "plan-documents/457b-plan-highlights.pdf",
+      "bytes": 14688,
+      "sha256": "17da317d2fab06abaa565c03728c39ae385953c026c226b9c128ff5a2ca7cc8e"
+    },
+    {
+      "file": "plan-documents/457b-plan-highlights.txt",
+      "bytes": 7666,
+      "sha256": "a347335923bf4aac319783f9519b02abe6eb20ea0ff5ea146be0e38f175fca22"
+    },
+    {
+      "file": "plan-documents/defined-benefit-retirement-plan-spd.pdf",
+      "bytes": 979161,
+      "sha256": "729c7a1a75e3682c366556ebf63bf19bdddfab9959a5324a6a883cabe0c73d6c"
+    },
+    {
+      "file": "plan-documents/defined-benefit-retirement-plan-spd.txt",
+      "bytes": 105941,
+      "sha256": "d3fc00f8a2b6502e25d3d7242a09eed467f27d95655fae56c851673a0853a3b7"
+    },
+    {
+      "file": "plan-documents/defined-contribution-retirement-plan-spd.pdf",
+      "bytes": 755557,
+      "sha256": "6e099eb8dd0c91c421cfdc68bfe729309630386fe758024a91a7b758571cb5bc"
+    },
+    {
+      "file": "plan-documents/defined-contribution-retirement-plan-spd.txt",
+      "bytes": 70232,
+      "sha256": "56cca52ed8907af2d088449b6e29c669e59828fd1af126ca9a540b6a312e09ca"
+    },
+    {
+      "file": "plan-documents/fund-changes-september-2026.pdf",
+      "bytes": 168432,
+      "sha256": "c53c8cd6f10925246c093b11e4ef5706491633b39668c25dc3cc87eaca42b5c9"
+    },
+    {
+      "file": "plan-documents/fund-changes-september-2026.txt",
+      "bytes": 6158,
+      "sha256": "7c562ec78feb5c6c3597369b8218c0db80b73ba4ea5bd3887bb798da7cc017d4"
+    },
+    {
+      "file": "plan-documents/hybrid-retirement-plan-rdd_erip-spd-2026_aod-1.pdf",
+      "bytes": 1249153,
+      "sha256": "c6e473a805116ec0d099da71c8483a185ea9912756a34485a098ce04a264d4ad"
+    },
+    {
+      "file": "plan-documents/hybrid-retirement-plan-rdd_erip-spd-2026_aod-1.txt",
+      "bytes": 166994,
+      "sha256": "1bebef36ec441956004c630b32cba7dfdba5060ba7674f0a517c17af42c63722"
+    },
+    {
+      "file": "plan-documents/spd-vrp_aod.pdf",
+      "bytes": 904828,
+      "sha256": "c43eed74dd6409223e3bc48f25fe19bc70e0eb0354c98692a3246986007fdd31"
+    },
+    {
+      "file": "plan-documents/spd-vrp_aod.txt",
+      "bytes": 96052,
+      "sha256": "f133579dc5deae605ccbd9efe4d6a88e0860697de7f567f8ed65bafb43bbe29e"
     },
     {
       "file": "sources/FXAIX-quarterly-review.pdf",
       "bytes": 273323,
       "sha256": "58eb8a55f5d211b9f9456b8efe76756fffdfe67b32e6e001aa8ee36bf4aeb9f2"
+    },
+    {
+      "file": "transactions/50405-history.json",
+      "bytes": 5497,
+      "sha256": "5478cacc6bfc6b5c9e8b54972fdab01b13309118293e37b0997ef151fff9bcef"
+    },
+    {
+      "file": "transactions/72954-history.json",
+      "bytes": 6578,
+      "sha256": "d250b62f5135422161da1671763a472a03d72adcd1092d3210768b7c5d7d4a51"
+    },
+    {
+      "file": "transactions/95899-history.json",
+      "bytes": 10613,
+      "sha256": "15f1c7b715258906933f1a5defbbc9a9e67c2df8e9ae41fc7c77f000a466df91"
+    },
+    {
+      "file": "um-contributions.json",
+      "bytes": 600,
+      "sha256": "b1d290cdb41c616eaf6574c2d14b2677fd16cd517584bfc713d0d967bc8c29be"
+    },
+    {
+      "file": "vesting-details.json",
+      "bytes": 889,
+      "sha256": "5f9fe7d65bc2cd84cf3f2cbbe14b95c3d752a2fa944642064e57bf686296e7b1"
     }
   ]
 }

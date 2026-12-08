@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-04",
+  "source": "Fidelity combined online statement generated December 7, 2026",
+  "accounts": [
+    {
+      "plan": "50405",
+      "name": "UM 403(b)",
+      "balance": 13536.8,
+      "vested_balance": null,
+      "vested_percent": null,
+      "display": "N/A"
+    },
+    {
+      "plan": "72954",
+      "name": "UM 457(b)",
+      "balance": 22907.43,
+      "vested_balance": 22907.43,
+      "vested_percent": 100,
+      "display": null
+    },
+    {
+      "plan": "95899",
+      "name": "UM 401(a) ERIP",
+      "balance": 22776.85,
+      "vested_balance": 0,
+      "vested_percent": 0,
+      "display": null
+    }
+  ],
+  "rules_source": "plan-documents/401a-plan-highlights.pdf",
+  "401a_rule": "University base and matching contributions vest following three years of creditable service, not necessarily consecutive. Individual service-credit date not verified."
+}
